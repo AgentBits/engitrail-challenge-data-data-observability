@@ -1,0 +1,21 @@
+{
+  "name": "engitrail-challenge-data-data-observability",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail data challenge: watch tables for freshness, volume and schema drift, with alerts that don't flap.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}
